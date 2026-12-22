@@ -5,6 +5,7 @@
 <p align="center">
   <samp>
     한양대 ERICA ICT융합학부 · 컴퓨터학부 ·
+    <a href="https://www.linkedin.com/in/oofrog">LinkedIn</a> ·
     <a href="mailto:oofrog0823@gmail.com">Email</a>
   </samp>
 </p>
